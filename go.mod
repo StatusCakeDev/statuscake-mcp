@@ -7,7 +7,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/spf13/cobra v1.10.2
-	github.com/spf13/pflag v1.0.10
+	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/tomasbasham/cli-runtime v0.0.0-20261001063411-ce582f58a98b
 	github.com/tomasbasham/gofp v0.0.0-20260227012010-4174039de329
